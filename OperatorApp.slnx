@@ -1,3 +1,13 @@
 <Solution>
-  <Project Path="OperatorApp/OperatorApp.csproj" />
+  <Folder Name="/ApplicationCore/">
+    <Project Path="src/DomainModel/DomainModel.csproj" Id="22465d92-94cc-4ba0-a166-1c8ba90e1c89" />
+    <Project Path="src/Interfaces/Interfaces.csproj" Id="fe2694ec-7cf3-46f9-921c-de293c952797" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="src/BLL/BLL.csproj" Id="e7144517-afde-49ff-b132-6274df148b15" />
+    <Project Path="src/DAL/DAL.csproj" Id="1c4c9329-aeab-4225-87fc-cbea0dfd138a" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="src/OperatorApp/OperatorApp.csproj" />
+  </Folder>
 </Solution>
